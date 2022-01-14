@@ -1,1 +1,1 @@
-![StateDiagrm](https://www.dropbox.com/s/eqpycr4jw8m55uq/PhobGCC%20State%20Diagram.jpg?raw=1)
+![StateDiagrm](https://www.dropbox.com/s/b0hom3aojv68rbp/PhobGCC%20State%20Diagram.png?raw=1)
