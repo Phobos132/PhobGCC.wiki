@@ -1,1 +1,7 @@
-Work In Progress
+For a thorough introduction to kalman filters check out the website: https://www.kalmanfilter.net/
+
+Kalman filters are a very common way of estimating some parameter when all you have is noisy measurements. We can use one to perform the same basic function snapback capacitors do, but with a lot more control over how the filtering is done. My goal was to make a controller which will filter out snapback while still remaining responsive.
+
+To do this I made 2 adjustments to the kalman filter: I added damping (a "force" inversely proportional to the velocity) to the state transition matrix, and I made the measurement and process variance position dependent.
+
+WIP, to be completed
