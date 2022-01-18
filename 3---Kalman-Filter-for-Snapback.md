@@ -6,6 +6,6 @@ To do this I made 2 adjustments to the kalman filter: I added damping (a "force"
 ![snapback](https://www.dropbox.com/s/9c2fvkmvdjq4pan/PhobGCC%20snapback%20response.png?raw=1)
 
 And pivots:
-![pivot](https://www.dropbox.com/s/9c2fvkmvdjq4pan/PhobGCC%20snapback%20response.png?raw=1)
+![pivot](https://www.dropbox.com/s/b1nram2f9w66fm3/PhobGCC%20Pivot%20Response.png?raw=1)
 
 WIP, to be completed
