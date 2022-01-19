@@ -2,9 +2,9 @@ The 4 pages here explain pretty much everything important about how the phobGCC 
 
 1 - Hall Effect Sensors
 
-2 - Linearization
+2 - Signal Linearization
 
-3 - Kalman Filters
+3 - Kalman Filter for Snapback
 
 4 - Notch Remapping
 
