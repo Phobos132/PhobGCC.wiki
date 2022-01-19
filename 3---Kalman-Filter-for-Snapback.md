@@ -4,9 +4,9 @@ Kalman filters are a very common state estimation technique when all you have ar
 
 To do this I made 2 adjustments to the kalman filter: I added damping (a "force" inversely proportional to the velocity) to the state transition matrix, and I made the measurement and process variance position dependent.
 
-The added damping is what makes the filter try to smooth out the unwanted snapback oscillations, the filter 'thinks' that the stick should move slowly. The variances are how the filter decides to trust what it 'thinks' should happen vs what it is actually measuring.
+The added damping is what makes the filter try to smooth out the unwanted snapback oscillations, the filter 'thinks' that the stick should move slowly. The variances tell the filter whether it should trust what it 'thinks' should happen vs what it is actually measuring.
 
-If the measurement variance is high (eg the measurements are noisy) then the filter should trust those measurements less. Conversly, if someone is pushing the stick around very fast (high process variance) then what the filter 'thinks' is happening is likely wrong, and it should trust the measurements more. So if we have high measurement variance and low process variance, the filter will mostly ignore the measurements and the signal will be very smooth. If we have low measurement variance and high process variance, the filter will track the measurements very closely, reacting fast to any changes.
+If the measurement variance is high (eg the measurements are noisy) then the filter should trust those measurements less. Conversely, if someone is pushing the stick around very fast (high process variance) then what the filter 'thinks' is happening is likely wrong, and it should trust the measurements more. So if we have high measurement variance and low process variance, the filter will mostly ignore the measurements and the signal will be very smooth. If we have low measurement variance and high process variance, the filter will track the measurements very closely, reacting fast to any changes.
 
 I found that a good combination of variances is to use a x^6 relationship between the stick position and the variances:
 
