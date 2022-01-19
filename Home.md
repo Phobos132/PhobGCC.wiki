@@ -1,8 +1,11 @@
 The 4 pages here explain pretty much everything important about how the phobGCC works:
 
 1 - Hall Effect Sensors
+
 2 - Linearization
+
 3 - Kalman Filters
+
 4 - Notch Remapping
 
 To summarize: The signals are read from the hall effect sensors and linearized to make them behave like potentiometers. Then the signal is filtered in a way that eliminates snapback but is still responsive. Then the position is remapped to the notch positions so that constant filing and adjusting of notches is not needed. There is no other manipulation, conditional statements, macros, PODE for dashback, PODE for uptilts, PODE for ledgedashes, etc. etc.
