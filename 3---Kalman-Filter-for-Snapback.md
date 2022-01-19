@@ -18,3 +18,4 @@ This gives the desired behavior of smoothing things when the stick is centered, 
 And pivots:
 ![pivot](https://www.dropbox.com/s/b1nram2f9w66fm3/PhobGCC%20Pivot%20Response.png?raw=1)
 
+You can see how initially the filter does not respond to the stick being moved away from the center during the initial dash (A). Once the stick gets near the gate the filter 'catches up' quickly and follows the stick very closely. When the stick starts to move across (B) the filter follows, but slows down more than the stick does near the center. This is because at this point the filter doesn't know if the stick is going to snapback or keep going. Once the stick passes through the center and reaches the gate on the other side (C) the filter once again 'catches up'. The stick is then released and the resulting snapback gets filtered out (D).
