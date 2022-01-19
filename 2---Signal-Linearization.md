@@ -1,4 +1,4 @@
-The signals coming from the hall effect sensors need to be scaled, and are likely non-linear. In order to make them behave the same way potentiometers would we need to linearize them. I'm doing this with a 3rd order polynomial fit.
+The signals coming from the hall effect sensors need to be scaled, and are likely non-linear. In order to make them behave the same way potentiometers we need to linearize them. I'm doing this with a 3rd order polynomial fit.
 
 Imagine we move the stick into the 8 different gate notches and record the x-position at each location. We would expect to get the values -1.0,-0.71,0,0.71, and 1.0, depending on which notch we were in. But with the hall effect sensors we might get something else, we might get -0.63,-0.52,0.0,0.29, and 0.33 for example.
 
