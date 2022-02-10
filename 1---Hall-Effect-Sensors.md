@@ -2,7 +2,7 @@ Hall Effect Sensors:
 
 Hall effect sensors work by measuring how hard moving charges get pushed/pulled by a magnetic field. Read more here: https://en.wikipedia.org/wiki/Hall_effect
 
-We can use this effect by attaching a magnet to the stickbox pivots in the correct orientation, and placing a sensor underneath it. When the magnetic field is perpendicular to the sensors direction of sensitivity, no field is detected and the sensor will output roughly half its supply voltage:
+We can use this effect by attaching a magnet to the stickbox pivots in the correct orientation, and placing a sensor underneath it. When the magnetic field is perpendicular to the sensors direction of sensitivity, no field is detected and the sensor will output ~1V:
 
 ![StateDiagrm](https://www.dropbox.com/s/kcgyeowarkq4my5/No%20Signal.png?raw=1)
 
@@ -12,4 +12,4 @@ When the field tilts one way, the output voltage will decrease:
 When the field tilts the other way, the output voltage will increase:
 ![StateDiagrm](https://www.dropbox.com/s/jms9m7buowt59t3/CW%20Signal.png?raw=1)
 
-When we glue the magnets on they are not perfectly aligned, so we won't get this perfect behavior, but this is roughly what happens. The microcontroller reads these voltages the same way it does from a potentiometer, but we will need to scale and linearize the signal before it can be used to control the stick. The primary advantage is that the hall effect sensor will not wear out like a potentiometer will, as long as the magnet stays in place it will continue working.
+When we glue the magnets on they are not perfectly aligned, so we won't get this perfect behavior, but this is roughly what happens. The microcontroller reads these voltages the same way it does from a potentiometer, but we will need to scale and possibly linearize the signal before it can be used to control the stick. The primary advantage is that the hall effect sensor will not wear out like a potentiometer will, as long as the magnet stays in place it will continue working.
